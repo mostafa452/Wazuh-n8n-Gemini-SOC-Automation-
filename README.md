@@ -8,7 +8,7 @@ When a high-severity security event occurs, the system automatically extracts th
 
 🏗️ System Architecture & Data Flow
 
-إظهار الرمز
+
 1. Detection (Wazuh Manager): Monitors system logs and triggers a custom script only when an alert reaches Severity Level 7 or higher.
 2. Ingestion & Filtering (n8n): Receives the JSON alert via a Webhook and validates the severity level to protect API rate limits.
 3. AI Triage (Google Gemini): Processes the raw JSON payload, identifies the attack vector, source IP, and target host, and generates immediate containment steps.
