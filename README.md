@@ -1,0 +1,1 @@
+# Wazuh-n8n-Gemini-SOC-Automation-
